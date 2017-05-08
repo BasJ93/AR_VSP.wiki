@@ -1,5 +1,9 @@
 =Assignment VSP Minor AR=
 
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg)](https://www.youtube.com/watch?v=YOUTUBE_VIDEO_ID_HERE)
+
+[![There should be a demo video here]((https://img.youtube.com/vi/HDXrFKd6qk0/0.jpg)https://youtu.be/HDXrFKd6qk0]
+
 ===Assignment discription===
 
 The assignment for VSP consists of finding and tracking an object in an image or image stream (video). I chose to find and track a yellow ball in an image stream using openCV on ROS.
@@ -18,5 +22,6 @@ To be able to run this application, the following prerequisites should be fulfil
 * ROS OpenCV3
 * ROS OpenCV-bridge
 * ROS usb-cam
+
 
 The clone this repository into your catkin_ws and run the application.
