@@ -2,7 +2,21 @@
 
 ==Assignment discription==
 
+The assignment for VSP consists of finding and tracking an object in an image or image stream (video). I chose to find and track a yellow ball in an image stream using openCV on ROS.
 
 ==Sollution==
 
+To find the ball in the image frame, the image is first converted from RGB color space to HSV space. On the converted image a threshold is applied to find all the yellow in the frame. The resulting image is blurred to remove sharp edges, and to this image a threshold filter is applied to turn the image in to a binary image.
+
+This binary image is fed to a contour finding algorithm. This algorithm returns an array containing all the contours found in the image with its location and size in pixels. This array is fed to the max function in python, and the biggest contour by size is selected. Using the position and the size of this contour a circle is drawn on the original image, where the ball should be. This image is then shown on the screen.
+
 ==Setup==
+
+To be able to run this application, the following prerequisites should be fulfilled:
+* ROS
+* Python 3
+* ROS OpenCV3
+* ROS OpenCV-bridge
+* ROS usb-cam
+
+The clone this repository into your catkin_ws and run the application.
