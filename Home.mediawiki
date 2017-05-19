@@ -1,5 +1,6 @@
 =Assignment VSP Minor AR=
 
+==Color detection==
 [https://youtu.be/HDXrFKd6qk0 [[https://img.youtube.com/vi/HDXrFKd6qk0/0.jpg]]]
 
 Click the image to go to YouTube for the full video.
@@ -25,3 +26,15 @@ To be able to run this application, the following prerequisites should be fulfil
 
 
 The clone this repository into your catkin_ws and run the application.
+
+==HAAR Cascade image classifier==
+
+===Assignment Discription===
+
+Employing a method to detect a known object in an image of video. I choose to train a HAAR cascade classifier to detect traffic STOP signs.
+
+===Solution===
+
+To train the cascade a set of 50 images was downloaded from the internet to create a positive image dataset. The images were cropped to just the STOP sign, and kept in an aspect ratio of 1:1. A set of 700 images not containing any traffic signs was downloaded using image-net.org to provide a negative image sample set. Using the opencv_createsamples tool provided by openCV, a set of 1700 samples build out of the positive set and the negative set can be created to train the classifier. After this set has been generated, the opencv_traincascade tool can be used to train a cascade classifier. I choose to train a 20 stage classifier to increase my chance of success in detecting the sings.
+
+When running the trained classifier on the training data, the classifier did not identify 4 out of the 52 positive samples as a STOP sign. Testing with a video found on YouTube, consisting of footage shot hand-held from inside a car in traffic conditions, showed the cascade capable of finding both signs in the video. In the first frames of the video a few false positives occur.
